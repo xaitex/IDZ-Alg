@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "IDZ Alg", "IDZ Alg\IDZ Alg.pyproj", "{A8E305D0-8DC3-4939-8155-EA7A7163562E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A8E305D0-8DC3-4939-8155-EA7A7163562E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A8E305D0-8DC3-4939-8155-EA7A7163562E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A0261EE1-6FEF-44AF-97C0-9665CE3210B0}
+	EndGlobalSection
+EndGlobal
